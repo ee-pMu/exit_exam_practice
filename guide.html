@@ -5,11 +5,12 @@
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="favicon.png">
 <meta name="description" content="Practise for the Electrical Engineering exit exam: timed mock exams, practice by topic with explanations, and progress tracking.">
+<meta property="og:url" content="https://ee-pmu.github.io/exit_exam_practice/guide.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EE Exit Exam Practice">
 <meta property="og:title" content="Guide · EE Exit Exam Practice">
 <meta property="og:description" content="Practise for the Electrical Engineering exit exam: timed mock exams, practice by topic with explanations, and progress tracking.">
-<meta property="og:image" content="share-preview.png">
+<meta property="og:image" content="https://ee-pmu.github.io/exit_exam_practice/share-preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Exit Exam Practice, Electrical Engineering Department, Prince Mohammad Bin Fahd University">
@@ -75,10 +76,10 @@
 <main id="app" tabindex="-1"><section class="view guide">
 <p><a class="linkbtn" href="index.html">&larr; Back to practice</a></p>
 <h1>Guide</h1>
-<p class="muted">How to use the practice site. Students need the first part only. The second part is for the department.</p>
-<nav class="card gtoc" aria-label="Contents"><a href="#students">For students</a><a href="#department">For the department</a><a href="#trouble">If something goes wrong</a></nav>
+<p class="muted">How to use the practice site, step by step.</p>
+<nav class="card gtoc" aria-label="Contents"><a href="#students">Using the site</a><a href="#trouble">If something goes wrong</a></nav>
 
-<h2 class="h2" id="students">For students</h2>
+<h2 class="h2" id="students">Using the site</h2>
 <ol class="gsteps">
 <li><h3>Sign in with your student ID</h3><p>Type your university student ID and press Continue. Only IDs that the department has selected are accepted. If yours is refused, ask the department to add it. You stay signed in on this device until you press Sign out.</p><img class="gshot" src="guide/1-sign-in.png" alt="The sign-in screen with a box for the student ID" loading="lazy"></li>
 <li><h3>Go through the tutorial and the demo round</h3><p>On your first visit a short tutorial explains the site, then you answer three demo questions. Nothing in the demo is recorded. You can open the tutorial again at any time with the Tutorial button on the start screen.</p><img class="gshot" src="guide/2-tutorial.png" alt="The first page of the tutorial" loading="lazy"><img class="gshot" src="guide/3-demo.png" alt="The demo round, with an orange hint above the question" loading="lazy"></li>
@@ -90,25 +91,12 @@
 </ol>
 <div class="card panel"><h3 class="h3">Keyboard</h3><p class="nomargin">A, B, C, D choose an answer. Enter checks the answer or moves on. In a mock exam the left and right arrow keys move between questions. Escape closes a panel.</p></div>
 
-<h2 class="h2" id="department">For the department</h2>
-<p>Everything is done on the <a href="manage.html">department page</a>. It works in your browser; nothing you type there is sent anywhere.</p>
-<img class="gshot" src="guide/9-department.png" alt="The department page with the question list, the student IDs and the password boxes" loading="lazy">
-<ol class="gsteps">
-<li><h3>Each session: update who may sign in</h3><p>Press Open what is on the site now and type the department password. The current questions and student IDs load. Add or remove IDs, one per line, or load a list file. The page shows who is added and who is removed.</p></li>
-<li><h3>Change questions or pictures (optional)</h3><p>Choose a bank file (a CSV, or a ZIP with one CSV and the pictures) to replace the questions. To put a picture on a question, find it in the list and press Add picture. The format is the same as for the mock exam on the Raspberry Pi.</p></li>
-<li><h3>Make the files</h3><p>Type the department password twice (at least 12 characters, and keep it private) and press the button to make the files. Download <code>access.json</code> and <code>bank.enc</code>.</p></li>
-<li><h3>Upload the two files</h3><p>On GitHub, open the site's repository, open the <code>bank</code> folder, choose Add file, then Upload files, drop both files in and press Commit changes. The site updates in about a minute. An ID you removed stops working from then on. Students keep their progress.</p></li>
-</ol>
-<div class="card panel"><h3 class="h3">What the sign-in can and cannot do</h3><p class="nomargin">The questions are stored locked, and only a selected student ID or the department password opens them. There is no server, so the ID is the only thing a student needs: a student could share an ID, and IDs that follow a pattern could be guessed. Do not put questions on this site that must stay secret for the real mock exam.</p></div>
-<div class="card panel"><h3 class="h3">Reports from students</h3><p class="nomargin">To receive "Report a problem" messages by email, put an address in <code>bank/settings.json</code>, for example <code>{ "reportEmail": "name@example.edu" }</code>. That file is public, so use a shared department address.</p></div>
-
 <h2 class="h2" id="trouble">If something goes wrong</h2>
 <dl class="gfaq">
 <dt>"That ID is not on the list"</dt><dd>Check the digits. If they are right, the department has not added the ID yet, or has removed it.</dd>
 <dt>My progress is gone</dt><dd>Progress is kept in the browser of one device. It is lost if you clear the browser's data, use private browsing, or switch browser. Save a progress file now and then.</dd>
 <dt>The site does not open without a connection</dt><dd>It must have been opened once with a connection, on the same browser, and you must have signed in once.</dd>
 <dt>A question looks wrong</dt><dd>Press Report a problem under the question and send the report to the department.</dd>
-<dt>The department password is lost</dt><dd>It cannot be recovered. Start again on the department page with the bank file and the list of IDs, and set a new password.</dd>
 <dt>The text is too small</dt><dd>Use A+ above a question, or the browser's zoom (Ctrl and +).</dd>
 </dl>
 </section><footer class="foot" id="gfoot"></footer></main>

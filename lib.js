@@ -1,9 +1,10 @@
 'use strict';
 /* Shared by the practice page and the department page: reading a question bank file, and locking it to student IDs.
    The bank format is the same as the department's mock exam app: a CSV, or a ZIP holding one CSV and the pictures it names. */
-const VERSION = '1.1.0';
+const VERSION = '1.1.1';
 const CHANGES = [
-  {v:'1.1.0', date:'December 2026', items:['Tutorial and demo round, shown on the first visit and open at any time.', 'Missed questions come back after 1, 3 and 7 days.', 'Practice by topic, and a "What to do next" plan on the start screen.', 'Save a question, write a note on it, or report a problem with it.', 'Save your progress to a file to move it to another device.', 'Three looks to choose from: Campus Classic (recommended), Crisp (light) and Night Console (dark).', 'Works without a connection after the first visit and can be installed like an app.', 'Department page: a department password opens the student list so IDs can be added and removed each session.']},
+  {v:'1.1.1', date:'December 2026', items:['The guide page is now for students only.']},
+  {v:'1.1.0', date:'December 2026', items:['Tutorial and demo round, shown on the first visit and open at any time.', 'Missed questions come back after 1, 3 and 7 days.', 'Practice by topic, and a "What to do next" plan on the start screen.', 'Save a question, write a note on it, or report a problem with it.', 'Save your progress to a file to move it to another device.', 'Three looks to choose from: Campus Classic (recommended), Crisp (light) and Night Console (dark).', 'Works without a connection after the first visit and can be installed like an app.']},
   {v:'1.0.0', date:'December 2026', items:['First version: student ID sign-in, timed mock exam, practice by section with explanations, mistakes review, progress history, pictures in questions, calculator, formula sheet and three looks.']},
 ];
 const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

@@ -2,6 +2,9 @@
 
 The same list is shown in the site under "What is new" (it is kept in `lib.js`).
 
+## 1.1.1 (December 2026)
+- The guide page is for students only. The department guide is now a separate document.
+
 ## 1.1.0 (December 2026)
 - Tutorial and demo round: required on the first visit, open at any time from the start screen.
 - Missed questions come back after 1, 3 and 7 days.
@@ -9,7 +12,6 @@ The same list is shown in the site under "What is new" (it is kept in `lib.js`).
 - Save a question, write a note on it, report a problem with it.
 - Save progress to a file and load it on another device.
 - Works without a connection after the first visit; can be installed like an app.
-- Department page: a department password opens the student list so IDs can be added and removed each session.
 - Progress is kept when the department makes new bank files.
 - Bank files may carry a picture for each option and for the explanation (`image_a` to `image_d`, `explanation_image`), as in the Raspberry Pi app.
 - Three looks: Campus Classic (recommended), Crisp (light) and Night Console (dark).
