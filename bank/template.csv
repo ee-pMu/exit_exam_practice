@@ -1,0 +1,3 @@
+section,points,question,option_a,option_b,option_c,option_d,correct,image,outcome,explanation
+Circuits,1,"What is the unit of electrical resistance?",Volt,Ohm,Farad,Henry,B,,,"Resistance is measured in ohms."
+Circuits,2,"For the circuit in the picture, what is the current? (Example of a question with a picture: put the picture file in the same ZIP.)",0.5 A,1 A,2 A,4 A,B,circuit-1.png,,"Use Ohm's law."

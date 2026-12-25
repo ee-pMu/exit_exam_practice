@@ -1,0 +1,30 @@
+Circuits
+Ohm's law: $V = IR$   Power: $P = VI = I^2R = V^2/R$
+Series: $R_{eq} = R_1 + R_2$   Parallel: $R_{eq} = \dfrac{R_1R_2}{R_1 + R_2}$
+Capacitor: $i = C\,\dfrac{dv}{dt}$, $W = \tfrac12 Cv^2$   Inductor: $v = L\,\dfrac{di}{dt}$, $W = \tfrac12 Li^2$
+Time constants: $\tau = RC$, $\tau = L/R$   First-order response: $x(t) = x(\infty) + [x(0) - x(\infty)]e^{-t/\tau}$
+Impedance: $Z_L = j\omega L$, $Z_C = \dfrac{1}{j\omega C}$   Resonance: $\omega_0 = \dfrac{1}{\sqrt{LC}}$
+AC power: $P = V_{rms}I_{rms}\cos\theta$   Maximum power transfer: $P_{max} = \dfrac{V_{th}^2}{4R_{th}}$
+Three-phase (Y): $V_L = \sqrt3\,V_\phi$
+
+Electronics
+Diode: $I = I_S(e^{V/nV_T} - 1)$, $V_T \approx 25$ mV   BJT: $I_C = \beta I_B$, $I_E = I_B + I_C$
+MOSFET (saturation): $I_D = \tfrac12 k_n (V_{GS} - V_t)^2$
+Op-amp: inverting $A_v = -R_f/R_1$, non-inverting $A_v = 1 + R_f/R_1$
+Decibels: $A_{dB} = 20\log_{10}|A_v|$   Rectifiers: half-wave $V_{dc} = V_m/\pi$, full-wave $V_{dc} = 2V_m/\pi$
+
+Signals and Systems
+Laplace: $u(t) \leftrightarrow \dfrac1s$, $e^{-at}u(t) \leftrightarrow \dfrac{1}{s+a}$, $\sin(\omega t)u(t) \leftrightarrow \dfrac{\omega}{s^2+\omega^2}$, $\cos(\omega t)u(t) \leftrightarrow \dfrac{s}{s^2+\omega^2}$
+Final value: $\lim_{t\to\infty} x(t) = \lim_{s\to0} sX(s)$   z-transform: $a^n u[n] \leftrightarrow \dfrac{1}{1 - az^{-1}}$
+Sampling: $f_s > 2f_{max}$   Convolution: $y(t) = \int x(\tau)h(t-\tau)\,d\tau$
+
+Electromagnetics
+Coulomb: $F = \dfrac{q_1q_2}{4\pi\varepsilon_0 r^2}$   $\varepsilon_0 = 8.854\times10^{-12}$ F/m, $\mu_0 = 4\pi\times10^{-7}$ H/m
+Capacitor: $C = \dfrac{\varepsilon A}{d}$   Faraday: $e = -N\,\dfrac{d\Phi}{dt}$   Force: $F = BIL$
+Waves: $v = \dfrac{c}{\sqrt{\varepsilon_r\mu_r}}$, $\lambda = v/f$, $\eta_0 \approx 377\ \Omega$
+Lines: $\Gamma = \dfrac{Z_L - Z_0}{Z_L + Z_0}$, $\text{VSWR} = \dfrac{1+|\Gamma|}{1-|\Gamma|}$, quarter-wave $Z_T = \sqrt{Z_0Z_L}$
+
+Digital Systems
+De Morgan: $(AB)' = A' + B'$, $(A+B)' = A'B'$   Absorption: $A + AB = A$
+Two's complement of $N$: invert the bits and add 1   A counter with $n$ flip-flops has up to $2^n$ states
+Maximum clock rate: $T_{min} = t_{clk\to Q} + t_{logic} + t_{setup}$
